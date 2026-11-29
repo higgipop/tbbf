@@ -17,6 +17,7 @@ export interface Member {
 export const members: Member[] = [
 {
     slug: "brian-dodd",
+    hasPhoto: true,
     name: "Brian Dodd",
     company: "Next Path Career Partners",
     category: "Employee IT Staffing",
@@ -25,6 +26,7 @@ export const members: Member[] = [
   },
   {
     slug: "chris-stewart",
+    hasPhoto: true,
     name: "Chris Stewart",
     company: "Networking Consultant",
     category: "Networking Consulting",
@@ -33,6 +35,7 @@ export const members: Member[] = [
   },
   {
     slug: "daniel-brunal",
+    hasPhoto: true,
     name: "Daniel Brunal",
     company: "Parrot Productions",
     category: "Video Production",
@@ -43,6 +46,7 @@ export const members: Member[] = [
   },
   {
     slug: "fred-wallrapp",
+    hasPhoto: true,
     name: "Fred Wallrapp",
     company: "Tribute Telecom",
     category: "Telecom Cabling / Hosted VOIP",
@@ -51,6 +55,7 @@ export const members: Member[] = [
   },
   {
     slug: "gil-fernandez",
+    hasPhoto: true,
     name: "Gil Fernandez",
     company: "The Bank of Tampa",
     category: "Commercial Lending",
@@ -59,6 +64,7 @@ export const members: Member[] = [
   },
   {
     slug: "jeff-orchard",
+    hasPhoto: true,
     name: "Jeff Orchard",
     company: "Supporting Strategies",
     category: "Bookkeeping & Accounting",
@@ -79,6 +85,7 @@ export const members: Member[] = [
   },
   {
     slug: "jon-slater",
+    hasPhoto: true,
     name: "Jon Slater",
     company: "Lincoln Property Company",
     category: "Real Estate - Commercial Sales & Leasing",
@@ -87,6 +94,7 @@ export const members: Member[] = [
   },
   {
     slug: "juan-segura",
+    hasPhoto: true,
     name: "Juan Segura",
     company: "Segura Gallo HR / Consulting",
     category: "Payroll",
@@ -95,6 +103,7 @@ export const members: Member[] = [
   },
   {
     slug: "justin-cole",
+    hasPhoto: true,
     name: "Justin Cole",
     company: "HALO",
     category: "Promotional Products",
@@ -103,6 +112,7 @@ export const members: Member[] = [
   },
   {
     slug: "larry-stephen",
+    hasPhoto: true,
     name: "Larry Stephen",
     company: "The Design Firm, Inc",
     category: "Commercial Audio & Video",
@@ -111,6 +121,7 @@ export const members: Member[] = [
   },
   {
     slug: "mark-purtee",
+    hasPhoto: true,
     name: "Mark Purtee",
     company: "Murphy Business Sales",
     category: "Business Broker",
@@ -147,6 +158,7 @@ export const members: Member[] = [
   },
   {
     slug: "nick-smith",
+    hasPhoto: true,
     name: "Nick Smith",
     company: "Fortified Technology",
     category: "Managed IT Services",
@@ -159,6 +171,7 @@ export const members: Member[] = [
   },
   {
     slug: "rob-shobe",
+    hasPhoto: true,
     name: "Rob Shobe",
     company: "Insurance Office of America (IOA)",
     category: "Insurance (Commercial P & C)",
@@ -180,6 +193,7 @@ export const members: Member[] = [
   },
   {
     slug: "ron-martin",
+    hasPhoto: true,
     name: "Ron Martin",
     company: "Southlake Signs Tampa",
     category: "Signs & Graphics",
@@ -192,6 +206,7 @@ export const members: Member[] = [
   },
   {
     slug: "sergei-galeano",
+    hasPhoto: true,
     name: "Sergei Galeano",
     company: "Galeano Consulting, Inc",
     category: "CFO and Strategic Services",
@@ -200,6 +215,7 @@ export const members: Member[] = [
   },
   {
     slug: "shane-mihok",
+    hasPhoto: true,
     name: "Shane Mihok",
     company: "Reimagined Office Furnishings (ROF)",
     category: "Commercial Office Furniture",
@@ -208,6 +224,7 @@ export const members: Member[] = [
   },
   {
     slug: "shawn-spiering",
+    hasPhoto: true,
     name: "Shawn Spiering",
     company: "ADT Security",
     category: "Business & Residential Security",
@@ -217,6 +234,7 @@ export const members: Member[] = [
   },
   {
     slug: "gary-hoffman",
+    hasPhoto: true,
     name: "Gary Hoffman",
     company: "Olympia Moving",
     category: "Commercial Mover",
@@ -225,6 +243,7 @@ export const members: Member[] = [
   },
   {
     slug: "vanessa-ferguson",
+    hasPhoto: true,
     name: "Vanessa Ferguson",
     company: "Fidara Legal, PLLC",
     category: "Corporate Attorney",
@@ -234,6 +253,7 @@ export const members: Member[] = [
   },
   {
     slug: "freddie-rappina",
+    hasPhoto: true,
     name: "Freddie Rappina",
     company: "Opta Financial",
     category: "Wealth Management",
