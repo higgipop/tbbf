@@ -76,7 +76,7 @@ export default async function MemberProfilePage({
       "@type": "Organization",
       name: member.company,
     },
-    email: member.email,
+    ...(member.email ? { email: member.email } : {}),
     telephone: member.phone,
     ...(member.website ? { url: member.website } : {}),
     memberOf: {

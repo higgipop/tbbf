@@ -260,6 +260,15 @@ export const members: Member[] = [
     email: "frappina@optafinancial.com",
     phone: "(703) 544-7960",
   },
+  {
+    slug: "annika-mantius",
+    hasPhoto: true,
+    name: "Annika Mantius",
+    company: "TWI Construction",
+    category: "Commercial Construction",
+    email: "",
+    phone: "(727) 578-5819",
+  },
 ];
 
 export function getMemberBySlug(slug: string): Member | undefined {
