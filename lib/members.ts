@@ -264,10 +264,11 @@ export const members: Member[] = [
     slug: "annika-mantius",
     hasPhoto: true,
     name: "Annika Mantius",
-    company: "TWI Construction",
-    category: "Commercial Construction",
-    email: "",
+    company: "TWI Reconstruction",
+    category: "General Contractor",
+    email: "annika@twiflorida.com",
     phone: "(727) 578-5819",
+    website: "https://twiflorida.com/",
   },
 ];
 
